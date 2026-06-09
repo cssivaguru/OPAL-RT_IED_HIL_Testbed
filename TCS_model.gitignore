@@ -1,0 +1,12 @@
+# MATLAB temporary and autosave files
+*.asv
+*.mat
+*.mex*
+*.p
+
+# Simulink code generation and cache folders
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_slprj/
+slvnv_db/
