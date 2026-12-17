@@ -1,0 +1,63 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Archives
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# OPAL-RT / RT-LAB project configuration
+# (machine-specific: lab IP addresses, local paths, driver settings)
+**/configurations/
+.settings/
+.project
+*.opal
+*.llp
+*.llm
+*.probe
+
+# IEC 61850 device configuration (contains lab network addresses)
+*.CID
+
+# RT-LAB build output
+**/Opcommon/
+**/OpREDHAWK64target/
+**/models/*/report/
+**/help/help.html
+*.snap
+*.log
+
+# RT-LAB generated subsystem models
+*_[0-9]_sm_*.slx
+*_[0-9]_sc_*.slx
+
+# Manual model backups
+*_backup_*.slx
+
+# MATLAB / Simulink generated and temporary files
+slprj/
+*_ert_rtw/
+*_grt_rtw/
+*_slprj/
+slvnv_db/
+*.slxc
+*.slx.autosave
+*.slx.r20*
+*.asv
+*.autosave
+*.mat
+*.mex*
+*.p
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+.idea/
